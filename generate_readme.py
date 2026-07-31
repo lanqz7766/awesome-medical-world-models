@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CSV = os.path.join(HERE, "data", "medical_world_models.csv")
 # This is the latest completed evidence-audit snapshot, not the date on which a
 # README happens to be regenerated. Counts below are recomputed from CSV fields.
-AUDIT_SNAPSHOT = "2026-07-21"
+AUDIT_SNAPSHOT = "2026-07-30"
 
 TRACK_ORDER = [
     "T1_definition_review_digital_twin",
